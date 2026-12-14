@@ -1,5 +1,4 @@
 
-
 /* Основные настройки */
 * {
     margin: 0;
@@ -566,7 +565,7 @@ figcaption {
     padding-bottom: 0;
 }
 
-/* Разделители: иконка над названием */
+/* Разделители: крупная иконка над названием */
 .article > .section-separator {
     display: flex;
     flex-direction: column;
@@ -582,12 +581,11 @@ figcaption {
 
 .section-separator img {
     display: block;
-    width: 40px;
-    height: 40px;
-    max-width: 40px;
-    margin: 0;
+    width: 320px !important;
+    height: 220px !important;
+    max-width: 90% !important;
+    margin: 0 auto;
     object-fit: contain;
-    flex-shrink: 0;
 }
 
 .section-separator .step {
@@ -597,7 +595,7 @@ figcaption {
     max-width: 100%;
     margin: 0;
     transform: none;
-    font-size: 28px;
+    font-size: 34px !important;
     line-height: 1.3;
     font-weight: 700;
     color: #000;
@@ -658,7 +656,7 @@ figcaption {
     }
 }
 
-/* Планшеты и небольшие экраны */
+/* Адаптация для экранов до 768 px */
 @media (max-width: 768px) {
 
     h1 {
@@ -828,13 +826,13 @@ figcaption {
     }
 
     .section-separator img {
-        width: 32px;
-        height: 32px;
-        max-width: 32px;
+        width: 260px !important;
+        height: 180px !important;
+        max-width: 90% !important;
     }
 
     .section-separator .step {
-        font-size: 21px;
+        font-size: 24px !important;
     }
 
     /* Отступы между продуктами */
@@ -895,53 +893,4 @@ figcaption {
 /* Отступы у изображений продуктов */
 #ingredients .ingredient img {
     margin-bottom: 10px;
-}
-/* Увеличенный заголовок разделителя */
-.section-separator img {
-    width: 80px;
-    height: 80px;
-    max-width: 80px;
-}
-
-.section-separator .step {
-    font-size: 42px;
-}
-
-/* Мобильная версия */
-@media (max-width: 480px) {
-    .section-separator img {
-        width: 64px;
-        height: 64px;
-        max-width: 64px;
-    }
-
-    .section-separator .step {
-        font-size: 34px;
-    }
-}
-/* Крупные изображения разделителей */
-.section-separator img {
-    display: block;
-    width: 320px !important;
-    height: 220px !important;
-    max-width: 90% !important;
-    margin: 0 auto;
-    object-fit: contain;
-}
-
-/* Крупные названия разделов */
-.section-separator .step {
-    font-size: 42px !important;
-}
-
-/* Мобильная версия */
-@media (max-width: 480px) {
-    .section-separator img {
-        width: 260px !important;
-        height: 180px !important;
-    }
-
-    .section-separator .step {
-        font-size: 30px !important;
-    }
 }
