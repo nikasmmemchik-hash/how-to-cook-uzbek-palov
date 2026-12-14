@@ -919,3 +919,29 @@ figcaption {
         font-size: 34px;
     }
 }
+/* Крупные изображения разделителей */
+.section-separator img {
+    display: block;
+    width: 320px !important;
+    height: 220px !important;
+    max-width: 90% !important;
+    margin: 0 auto;
+    object-fit: contain;
+}
+
+/* Крупные названия разделов */
+.section-separator .step {
+    font-size: 42px !important;
+}
+
+/* Мобильная версия */
+@media (max-width: 480px) {
+    .section-separator img {
+        width: 260px !important;
+        height: 180px !important;
+    }
+
+    .section-separator .step {
+        font-size: 30px !important;
+    }
+}
