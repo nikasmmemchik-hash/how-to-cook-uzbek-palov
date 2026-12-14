@@ -836,3 +836,30 @@ figcaption {
     height: auto;
     object-fit: contain;
 }
+/* Уменьшаем расстояния между продуктами в блоке «Выбираем продукты» */
+
+#ingredients .ingredient {
+    margin-bottom: 18px;
+}
+
+/* Убираем лишний верхний отступ у заголовков продуктов */
+#ingredients .ingredient h2,
+#ingredients .ingredient h3 {
+    margin-top: 0;
+}
+
+/* Контролируем расстояние между изображением и следующим содержимым */
+#ingredients .ingredient img {
+    margin-bottom: 10px;
+}
+
+/* Мобильная версия */
+@media (max-width: 480px) {
+    #ingredients .ingredient {
+        margin-bottom: 14px;
+    }
+
+    #ingredients .ingredient img {
+        margin-bottom: 8px;
+    }
+}
