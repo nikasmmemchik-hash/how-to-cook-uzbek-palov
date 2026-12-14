@@ -787,3 +787,15 @@ figcaption {
     font-weight: 500;
     text-align: left;
 }
+/* Кнопка «Список продуктов» */
+.download-button {
+    background-color: #344C1E;
+    color: #fff;
+    border: none;
+    text-decoration: none;
+}
+
+.download-button:hover {
+    background-color: #263916;
+    color: #fff;
+}
