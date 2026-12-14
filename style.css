@@ -743,11 +743,3 @@ figcaption {
     .section-separator .step {
         font-size: 23px;
     }
-/* Заголовок «Готовим плов» — такая же ширина и центр, как у других разделов */
-#cooking > h2 {
-    max-width: 900px !important;
-    margin-left: 0 !important;
-    margin-right: auto !important;
-    text-align: center !important;
-}
-
