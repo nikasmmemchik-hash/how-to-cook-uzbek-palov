@@ -743,3 +743,84 @@ figcaption {
     .section-separator .step {
         font-size: 23px;
     }
+
+/* Компактный совет повара в правой колонке */
+
+.cooking-with-note > .chef-advice {
+    grid-column: 2;
+    grid-row: 1;
+    display: block;
+    width: 100%;
+    margin: 0;
+    padding: 15px;
+    border: none;
+    border-radius: 0;
+    background: transparent;
+    box-shadow: none;
+    text-align: left;
+}
+
+/* Маленькое фото повара */
+
+.chef-advice .chef-photo {
+    width: 65px;
+    height: 65px;
+    margin: 0 0 12px;
+}
+
+.chef-advice .chef-photo img {
+    display: block;
+    width: 65px;
+    height: 65px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+/* Текст совета */
+
+.chef-advice .chef-quote {
+    width: 100%;
+}
+
+.chef-advice .quote-title {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 14px;
+    line-height: 1.5;
+    font-weight: 700;
+}
+
+.chef-advice .chef-quote blockquote {
+    margin: 0;
+    font-size: 14px;
+    line-height: 1.7;
+    font-style: italic;
+}
+
+.chef-advice .chef-name {
+    margin-top: 10px;
+    font-size: 14px;
+    text-align: left !important;
+}
+
+/* На планшетах и телефонах */
+
+@media (max-width: 1250px) {
+    .cooking-with-note > .chef-advice {
+        grid-column: 1;
+        grid-row: auto;
+        max-width: 100%;
+    }
+}
+
+@media (max-width: 600px) {
+    .chef-advice .chef-photo {
+        width: 60px;
+        height: 60px;
+    }
+
+    .chef-advice .chef-photo img {
+        width: 60px;
+        height: 60px;
+    }
+}
