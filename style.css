@@ -180,7 +180,7 @@ h1 {
     display: none !important;
 }
 
-/* Изображение над заголовком раздела (вставляется ссылкой на путь) */
+/* Изображение над заголовком раздела */
 .section-icon {
     display: block;
     width: 100%;
@@ -236,7 +236,7 @@ h1 {
     max-width: 100%;
 }
 
-/* Заголовки разделов — по центру */
+/* Заголовки разделов */
 h2 {
     margin-bottom: 25px;
     color: #000;
@@ -326,6 +326,26 @@ figcaption {
     margin-right: auto;
 }
 
+/* Основной текст и заметка в двух колонках */
+.cooking-with-note {
+    display: grid;
+    grid-template-columns: minmax(0, 900px) 260px;
+    align-items: start;
+    gap: 35px;
+    width: 100%;
+    margin: 20px 0;
+}
+
+.cooking-text {
+    min-width: 0;
+}
+
+.cooking-text p {
+    margin-top: 0;
+    margin-bottom: 15px;
+}
+
+/* Заметка о зирваке */
 .cooking-note {
     width: 100%;
     margin: 0;
@@ -338,26 +358,11 @@ figcaption {
     text-align: left;
 }
 
-.cooking-text {
-    min-width: 0;
-}
-
-.cooking-note {
-    width: 100%;
-    margin: 0;
-    padding: 15px;
-    border: none;
-    border-radius: 0;
-    background: transparent;
-    color: #000;
-    font-size: 14px;
-    text-align: left;
-}
-
 .cooking-note p {
-    margin: 8px 0 0;
+    margin: 0;
 }
 
+/* Этапы приготовления */
 .cooking-steps {
     display: flex;
     flex-direction: column;
@@ -706,8 +711,8 @@ figcaption {
     }
 
     .chef-photo {
-        width: 120px;
-        height: 120px;
+        width: 75px;
+        height: 75px;
     }
 
     .chef-quote blockquote {
@@ -732,7 +737,7 @@ figcaption {
     }
 }
 
-/* Подзаголовки разделителей — такого же размера, как h2 */
+/* Подзаголовки разделителей */
 .section-separator .step {
     display: block !important;
     margin: 0 0 25px;
