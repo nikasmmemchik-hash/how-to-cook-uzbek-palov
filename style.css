@@ -813,7 +813,9 @@ figcaption {
 
     .download-section {
         padding: 0 !important;
-    }
+       .download-section {
+    padding-bottom: 10px;
+}
 
     .bon-appetit {
         font-size: 29px;
