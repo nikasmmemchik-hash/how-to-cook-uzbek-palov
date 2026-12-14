@@ -893,3 +893,10 @@ figcaption {
         margin-bottom: 0;
     }
 }
+/* Уменьшаем вертикальные отступы у советов повара */
+.chef-advice {
+    margin-top: -3px;
+    margin-bottom: -3px;
+    padding-top: 25px;
+    padding-bottom: 25px;
+}
