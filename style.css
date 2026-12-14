@@ -227,7 +227,7 @@ h1 {
     box-shadow: none;
 }
 
-/* Все основные разделы выравниваются по левой колонке */
+/* Основные разделы статьи */
 .article > .section:not(#cooking) {
     width: 100%;
     max-width: 900px;
@@ -333,9 +333,9 @@ figcaption {
 /* Основной текст и заметка в двух колонках */
 .cooking-with-note {
     display: grid;
-    grid-template-columns: minmax(0, 900px) 260px;
+    grid-template-columns: minmax(0, 880px) 260px;
     align-items: start;
-    gap: 35px;
+    gap: 55px;
     width: 100%;
     margin: 20px 0;
 }
@@ -349,7 +349,7 @@ figcaption {
     margin-bottom: 15px;
 }
 
-/* Заметка о зирваке */
+/* Заметки в правой колонке */
 .cooking-note {
     width: 100%;
     margin: 0;
@@ -524,6 +524,9 @@ figcaption {
 
 /* Финал */
 .bon-appetit {
+    position: relative;
+    left: calc((min(1195px, 92vw) - 100vw) / 2);
+    width: 100vw;
     padding: 0 0 10px;
     color: #000;
     font-size: 38px;
