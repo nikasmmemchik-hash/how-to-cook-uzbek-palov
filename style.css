@@ -410,8 +410,8 @@ figcaption {
 
 .chef-photo {
     flex-shrink: 0;
-    width: 150px;
-    height: 150px;
+    width: 75px;
+    height: 75px;
 }
 
 .chef-photo img {
