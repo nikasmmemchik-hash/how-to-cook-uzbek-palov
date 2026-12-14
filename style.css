@@ -897,10 +897,9 @@ figcaption {
 /* Надпись «Приятного аппетита!» по центру экрана */
 .bon-appetit {
     position: relative;
+    width: 100vw;
     left: 50%;
     transform: translateX(-50%);
-    width: 100vw;
-    max-width: 100vw;
     margin: 0;
     padding: 20px 0;
     box-sizing: border-box;
@@ -908,9 +907,9 @@ figcaption {
 }
 /* Отступы и выравнивание футера */
 .article-footer {
-    width: 92%;
-    max-width: 1195px;
-    margin: 40px auto 0;
+    padding-left: 20px;
+    box-sizing: border-box;
+}
     padding: 20px 0;
     box-sizing: border-box;
     text-align: center;
