@@ -904,3 +904,6 @@ figcaption {
 #ingredients .ingredient img {
     margin-bottom: 10px;
 }
+#ingredients > h2 {
+    margin-bottom: 20px !important;
+}
