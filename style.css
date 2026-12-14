@@ -900,3 +900,23 @@ figcaption {
     padding-top: 25px;
     padding-bottom: 25px;
 }
+/* Единое расстояние между всеми продуктами */
+#ingredients .ingredient {
+    margin-bottom: 0 !important;
+}
+
+#ingredients .ingredient + .ingredient {
+    margin-top: 24px !important;
+}
+
+/* Сохраняем одинаковый внутренний отступ сверху */
+#ingredients .ingredient {
+    padding-top: 10px;
+}
+
+/* Мобильная версия */
+@media (max-width: 480px) {
+    #ingredients .ingredient + .ingredient {
+        margin-top: 20px !important;
+    }
+}
