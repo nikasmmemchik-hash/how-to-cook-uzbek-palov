@@ -1,3 +1,4 @@
+
 /* Основные настройки */
 * {
     margin: 0;
@@ -538,6 +539,7 @@ figcaption {
 
 /* Адаптация для планшетов */
 @media (max-width: 1250px) {
+
     .article > .comparison {
         grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
     }
@@ -557,12 +559,14 @@ figcaption {
 }
 
 @media (max-width: 950px) {
+
     main.article > .intro {
         width: 100% !important;
     }
 }
 
 @media (max-width: 768px) {
+
     h1 {
         font-size: 30px;
     }
@@ -603,6 +607,7 @@ figcaption {
 
 /* Адаптация для телефонов */
 @media (max-width: 600px) {
+
     .article {
         width: 92%;
     }
@@ -622,6 +627,7 @@ figcaption {
 }
 
 @media (max-width: 480px) {
+
     .container {
         width: 92%;
     }
@@ -722,6 +728,7 @@ figcaption {
         font-size: 29px;
     }
 }
+
 /* Подзаголовки разделителей — такого же размера, как h2 */
 .section-separator .step {
     display: block !important;
@@ -734,12 +741,15 @@ figcaption {
 }
 
 @media (max-width: 768px) {
+
     .section-separator .step {
         font-size: 25px;
     }
 }
 
 @media (max-width: 480px) {
+
     .section-separator .step {
         font-size: 23px;
     }
+}
