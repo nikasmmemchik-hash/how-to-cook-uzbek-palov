@@ -908,9 +908,7 @@ figcaption {
 /* Отступы и выравнивание футера */
 .article-footer {
     padding-left: 20px;
+    padding-top: 20px;
+    padding-bottom: 20px;
     box-sizing: border-box;
-}
-    padding: 20px 0;
-    box-sizing: border-box;
-    text-align: center;
 }
