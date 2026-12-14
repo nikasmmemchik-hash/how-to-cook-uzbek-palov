@@ -1,3 +1,643 @@
+/* Основные настройки */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+}
+
+body {
+    margin: 0;
+    overflow-x: hidden;
+    font-family: 'Roboto', Arial, sans-serif;
+    color: #000;
+    background-color: #fff;
+    line-height: 1.7;
+}
+
+/* Шапка сайта */
+.header {
+    background-color: #fff;
+    border-bottom: 1px solid #000;
+    padding: 20px 0;
+    margin-bottom: 35px;
+}
+
+.header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: #000;
+    font-size: 23px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    color: #000;
+    font-size: 15px;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: #000;
+    text-decoration: underline;
+}
+
+/* Контейнеры и статья */
+.container {
+    max-width: 1400px;
+    width: 92%;
+    margin: 0 auto;
+}
+
+.article {
+    width: 92%;
+    max-width: 1195px;
+    margin-left: auto;
+    margin-right: auto;
+    padding-bottom: 50px;
+    text-align: left;
+}
+
+/* Вступление */
+main.article > .intro {
+    display: block;
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+.article .intro h1,
+.article .intro .lead {
+    width: 100%;
+    max-width: 900px;
+}
+
+h1 {
+    margin-bottom: 20px;
+    color: #000;
+    font-size: 38px;
+    line-height: 1.25;
+}
+
+.lead {
+    margin-bottom: 35px;
+    color: #000;
+    font-size: 18px;
+}
+
+/* Главное изображение на всю ширину окна */
+.full-width-image {
+    position: relative;
+    box-sizing: border-box;
+    width: 100vw !important;
+    max-width: 100vw !important;
+    margin: 0 0 30px calc(50% - 50vw) !important;
+    padding: 0 !important;
+    overflow: hidden;
+}
+
+.full-width-image img {
+    display: block;
+    width: 100% !important;
+    max-width: 100% !important;
+    height: clamp(280px, 40vw, 600px) !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    border: 0;
+    border-radius: 0;
+    object-fit: cover;
+    object-position: center;
+}
+
+/* Сравнение блюд */
+.comparison {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) 260px;
+    align-items: start;
+    gap: 20px;
+    width: 100%;
+    max-width: 1195px;
+    margin: 30px 0;
+}
+
+.comparison-item {
+    padding: 15px;
+    border: none;
+    border-radius: 0;
+    background: transparent;
+    text-align: center;
+}
+
+.comparison-item img {
+    width: 100%;
+    height: 250px;
+    border-radius: 0;
+    object-fit: cover;
+}
+
+.comparison-item h3 {
+    margin-bottom: 15px;
+    font-size: 22px;
+}
+
+.comparison-item p {
+    margin-top: 10px;
+}
+
+.comparison-description {
+    grid-column: auto;
+    padding: 15px;
+    border: none;
+    border-radius: 0;
+    background: transparent;
+    color: #000;
+    font-size: 14px;
+    text-align: left;
+}
+
+.comparison-description p {
+    margin: 0;
+}
+
+/* Мелкие подзаголовки удалены */
+.step {
+    display: none !important;
+}
+
+/* Изображение над заголовком раздела (вставляется ссылкой на путь) */
+.section-icon {
+    display: block;
+    width: 100%;
+    margin: 24px 0 12px;
+    text-align: center;
+}
+
+.section-icon img {
+    display: block;
+    width: 96px;
+    height: 96px;
+    max-width: 100%;
+    margin: 0 auto;
+    object-fit: contain;
+    border: 0;
+    border-radius: 0;
+}
+
+/* Общие секции */
+.section {
+    margin: 65px 0;
+}
+
+.article > section.section,
+.article > section.download-section {
+    margin-top: 0 !important;
+    margin-bottom: 60px !important;
+}
+
+#ingredients {
+    margin-top: 65px !important;
+}
+
+#serving {
+    margin-bottom: 20px !important;
+}
+
+.tea-section {
+    margin-top: 0 !important;
+    padding: 0;
+    border: none;
+    background: transparent;
+    box-shadow: none;
+}
+
+.article > .section:not(#cooking) {
+    width: 100%;
+    max-width: 900px;
+}
+
+.article > .section:not(#cooking) h2,
+.article > .section:not(#cooking) p {
+    max-width: 100%;
+}
+
+/* Заголовки разделов — по центру */
+h2 {
+    margin-bottom: 25px;
+    color: #000;
+    font-size: 30px;
+    line-height: 1.3;
+    text-align: center;
+}
+
+h3 {
+    margin-bottom: 12px;
+    color: #000;
+    font-size: 21px;
+}
+
+p {
+    margin-bottom: 15px;
+}
+
+.article h1,
+.article h3,
+.article p,
+.article figcaption {
+    text-align: left;
+}
+
+.article h2 {
+    text-align: center;
+}
+
+/* Ингредиенты — без оформления карточек */
+.ingredient {
+    margin-bottom: 45px;
+    padding: 25px;
+    border: none;
+    border-radius: 0;
+    background: transparent;
+}
+
+/* Сетки изображений */
+.image-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+    margin: 25px 0;
+}
+
+.image-grid.three {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.image-grid img,
+.image-grid figure img {
+    width: 100%;
+    height: 220px;
+    border-radius: 0;
+    object-fit: cover;
+}
+
+figure {
+    min-width: 0;
+}
+
+figcaption {
+    padding: 10px 0;
+    color: #000;
+    font-weight: 500;
+}
+
+.note {
+    padding: 15px;
+    border: none;
+    border-radius: 0;
+    background: transparent;
+    color: #000;
+}
+
+/* Приготовление плова */
+.article > #cooking {
+    width: 100%;
+    max-width: 1195px;
+}
+
+#cooking > h2 {
+    display: block;
+    max-width: 900px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.cooking-with-note {
+    display: grid;
+    grid-template-columns: minmax(0, 900px) 260px;
+    align-items: start;
+    gap: 35px;
+    width: 100%;
+    margin: 20px 0;
+}
+
+.cooking-text {
+    min-width: 0;
+}
+
+.cooking-note {
+    width: 100%;
+    margin: 0;
+    padding: 15px;
+    border: none;
+    border-radius: 0;
+    background: transparent;
+    color: #000;
+    font-size: 14px;
+    text-align: left;
+}
+
+.cooking-note p {
+    margin: 8px 0 0;
+}
+
+.cooking-steps {
+    display: flex;
+    flex-direction: column;
+    gap: 45px;
+    margin-top: 10px;
+}
+
+#cooking > .cooking-steps {
+    max-width: 900px;
+}
+
+.step-two .cooking-steps {
+    gap: 45px;
+}
+
+/* Этапы приготовления — без оформления карточек */
+.cooking-card {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    align-items: center;
+    gap: 25px;
+    margin: 0;
+    padding: 15px;
+    overflow: hidden;
+    border: none;
+    border-radius: 0;
+    background: transparent;
+}
+
+.cooking-card img {
+    width: 100%;
+    height: 250px;
+    border-radius: 0;
+    object-fit: cover;
+}
+
+.cooking-card h3 {
+    font-size: 20px;
+}
+
+/* Советы повара — компактная заметка в правой колонке */
+.cooking-with-note > .chef-advice {
+    display: block;
+    grid-column: 2;
+    grid-row: 1;
+    width: 100%;
+    margin: 0;
+    padding: 15px;
+    border: none;
+    border-radius: 0;
+    background: transparent;
+    box-shadow: none;
+    text-align: left;
+}
+
+.chef-advice .chef-photo {
+    width: 75px;
+    height: 75px;
+    margin: 0 0 10px;
+    flex-shrink: 0;
+}
+
+.chef-advice .chef-photo img {
+    display: block;
+    width: 75px;
+    height: 75px;
+    border: none;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.chef-advice .chef-quote {
+    width: 100%;
+}
+
+.chef-advice .quote-title {
+    display: block;
+    margin-bottom: 8px;
+    color: #000;
+    font-size: 14px;
+    line-height: 1.5;
+    font-weight: 700;
+}
+
+.chef-advice .chef-quote blockquote {
+    margin: 0;
+    border: none;
+    color: #000;
+    font-size: 14px;
+    font-style: italic;
+    line-height: 1.7;
+}
+
+.chef-advice .chef-name {
+    margin-top: 10px;
+    color: #000;
+    font-size: 14px;
+    font-weight: 500;
+    text-align: left !important;
+}
+
+/* Чай */
+.tea-image {
+    width: 300px;
+    max-width: 100%;
+    height: 220px;
+    margin-bottom: 15px;
+    border-radius: 0;
+    object-fit: cover;
+}
+
+/* Сохранение рецепта */
+.download-section {
+    margin: 0 0 60px !important;
+    padding: 0 !important;
+    border: none !important;
+    border-radius: 0;
+    background: transparent !important;
+    box-shadow: none !important;
+}
+
+.download-button {
+    display: inline-block;
+    margin: 10px 0 20px;
+    padding: 14px 28px;
+    border: 1px solid #000;
+    border-radius: 0;
+    background: #fff;
+    color: #000;
+    font-weight: 700;
+    text-decoration: none;
+    transition: background 0.3s;
+}
+
+.download-button:hover {
+    background: #fff;
+    color: #000;
+    text-decoration: underline;
+}
+
+/* Нижнее изображение на всю ширину окна */
+.full-width-photo {
+    position: relative;
+    box-sizing: border-box;
+    width: 100vw !important;
+    max-width: 100vw !important;
+    margin: 30px 0 30px calc(50% - 50vw) !important;
+    padding: 0 !important;
+    overflow: hidden;
+}
+
+.full-width-photo img {
+    display: block;
+    width: 100% !important;
+    max-width: 100% !important;
+    height: auto !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    border: 0;
+    border-radius: 0;
+}
+
+/* Финал */
+.bon-appetit {
+    padding: 0 0 10px;
+    color: #000;
+    font-size: 38px;
+    font-style: normal;
+    font-weight: 700;
+    text-align: center;
+}
+
+.article-footer {
+    padding-top: 20px;
+    border-top: 1px solid #000;
+    color: #000;
+    font-size: 14px;
+    line-height: 1.2;
+}
+
+.article-footer p,
+.article-footer div,
+.article-footer span {
+    margin-top: 0;
+    margin-bottom: 2px;
+    padding-top: 0;
+    padding-bottom: 0;
+}
+
+/* Адаптация для планшетов */
+@media (max-width: 1250px) {
+    .article > .comparison {
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    }
+
+    .comparison-description {
+        grid-column: 1 / -1;
+    }
+
+    .cooking-with-note {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .article > #cooking {
+        max-width: 900px;
+    }
+}
+
+@media (max-width: 950px) {
+    main.article > .intro {
+        width: 100% !important;
+    }
+}
+
+@media (max-width: 768px) {
+    h1 {
+        font-size: 30px;
+    }
+
+    h2 {
+        font-size: 25px;
+    }
+
+    .section-icon img {
+        width: 84px;
+        height: 84px;
+    }
+
+    .comparison {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .comparison-description {
+        grid-column: 1 / -1;
+    }
+
+    .cooking-card {
+        grid-template-columns: 1fr;
+    }
+
+    .cooking-card img {
+        height: 230px;
+    }
+
+    .full-width-image img {
+        height: 380px !important;
+    }
+
+    nav {
+        gap: 12px;
+    }
+}
+
+/* Адаптация для телефонов */
+@media (max-width: 600px) {
+    .article {
+        width: 92%;
+    }
+
+    .article > .comparison {
+        grid-template-columns: 1fr;
+    }
+
+    .comparison-description {
+        grid-column: 1;
+    }
+
+    .article > .section,
+    .article > #cooking {
+        max-width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+    .container {
+        width: 92%;
+    }
+
+    .header .container {
+        flex-direction: column;
+        gap: 15px;
+    }
+
     nav {
         flex-wrap: wrap;
         justify-content: center;
