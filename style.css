@@ -326,13 +326,16 @@ figcaption {
     margin-right: auto;
 }
 
-.cooking-with-note {
-    display: grid;
-    grid-template-columns: minmax(0, 900px) 260px;
-    align-items: start;
-    gap: 35px;
+.cooking-note {
     width: 100%;
-    margin: 20px 0;
+    margin: 0;
+    padding: 0 15px;
+    border: none;
+    border-radius: 0;
+    background: transparent;
+    color: #000;
+    font-size: 14px;
+    text-align: left;
 }
 
 .cooking-text {
