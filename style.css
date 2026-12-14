@@ -762,3 +762,28 @@ figcaption {
         font-size: 23px;
     }
 }
+/* Фото готового плова */
+.cooking-result {
+    width: 100%;
+    max-width: 100%;
+    padding: 0 15px;
+}
+
+.cooking-result figure {
+    width: 100%;
+    margin: 0;
+}
+
+.cooking-result img {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+
+.cooking-result figcaption {
+    padding: 10px 0;
+    color: #000;
+    font-weight: 500;
+    text-align: left;
+}
