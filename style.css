@@ -500,7 +500,7 @@ figcaption {
     padding: 14px 28px;
     border: none;
     border-radius: 0;
-    background: #344C1E;
+    background: #84966D;
     color: #fff;
     font-weight: 700;
     text-decoration: none;
@@ -508,7 +508,7 @@ figcaption {
 }
 
 .download-button:hover {
-    background: #263916;
+    background: #A3B879;
     color: #fff;
     text-decoration: none;
 }
