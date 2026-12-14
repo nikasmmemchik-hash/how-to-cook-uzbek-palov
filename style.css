@@ -309,7 +309,7 @@ figcaption {
     font-weight: 500;
 }
 
-/* Подписи и эмодзи над изображениями продуктов */
+/* Подписи над изображениями продуктов */
 #ingredients .image-grid figure {
     display: flex;
     flex-direction: column;
@@ -427,7 +427,7 @@ figcaption {
     align-items: flex-start;
     gap: 30px;
     margin: 0;
-    padding: 28px 30px;
+    padding: 25px 30px;
     border: none;
     border-radius: 0;
     background: transparent;
@@ -566,22 +566,28 @@ figcaption {
     padding-bottom: 0;
 }
 
-/* Разделители и их заголовки */
+/* Разделители: иконка над названием */
 .article > .section-separator {
-    display: block;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
     position: relative;
     width: 100%;
     max-width: 900px;
-    margin-left: 0 !important;
-    margin-right: auto !important;
+    margin: 35px 0 !important;
     text-align: center;
 }
 
 .section-separator img {
     display: block;
-    width: 100%;
-    max-width: 100%;
-    height: auto;
+    width: 40px;
+    height: 40px;
+    max-width: 40px;
+    margin: 0;
+    object-fit: contain;
+    flex-shrink: 0;
 }
 
 .section-separator .step {
@@ -589,9 +595,9 @@ figcaption {
     position: static;
     width: 100%;
     max-width: 100%;
-    margin: 0 0 25px;
+    margin: 0;
     transform: none;
-    font-size: 30px;
+    font-size: 20px;
     line-height: 1.3;
     font-weight: 700;
     color: #000;
@@ -652,6 +658,7 @@ figcaption {
     }
 }
 
+/* Планшеты и небольшие экраны */
 @media (max-width: 768px) {
 
     h1 {
@@ -689,10 +696,6 @@ figcaption {
 
     nav {
         gap: 12px;
-    }
-
-    .section-separator .step {
-        font-size: 25px;
     }
 }
 
@@ -818,8 +821,34 @@ figcaption {
         font-size: 29px;
     }
 
+    /* Разделители на телефонах */
+    .article > .section-separator {
+        gap: 6px;
+        margin: 25px 0 !important;
+    }
+
+    .section-separator img {
+        width: 32px;
+        height: 32px;
+        max-width: 32px;
+    }
+
     .section-separator .step {
-        font-size: 23px;
+        font-size: 17px;
+    }
+
+    /* Отступы между продуктами */
+    #ingredients .ingredient + .ingredient {
+        margin-top: 20px !important;
+    }
+
+    #ingredients .ingredient {
+        padding-top: 8px;
+        padding-bottom: 8px;
+    }
+
+    #ingredients .ingredient img {
+        margin-bottom: 8px;
     }
 }
 
@@ -836,10 +865,16 @@ figcaption {
     height: auto;
     object-fit: contain;
 }
-/* Уменьшаем расстояния между продуктами в блоке «Выбираем продукты» */
 
+/* Единое расстояние между всеми продуктами */
 #ingredients .ingredient {
-    margin-bottom: 18px;
+    margin-bottom: 0 !important;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+#ingredients .ingredient + .ingredient {
+    margin-top: 24px !important;
 }
 
 /* Убираем лишний верхний отступ у заголовков продуктов */
@@ -848,75 +883,16 @@ figcaption {
     margin-top: 0;
 }
 
-/* Контролируем расстояние между изображением и следующим содержимым */
-#ingredients .ingredient img {
-    margin-bottom: 10px;
-}
-
-/* Мобильная версия */
-@media (max-width: 480px) {
-    #ingredients .ingredient {
-        margin-bottom: 14px;
-    }
-
-    #ingredients .ingredient img {
-        margin-bottom: 8px;
-    }
-}
-/* Уменьшенные отступы между продуктами */
-
-#ingredients .ingredient {
-    margin-bottom: 12px;
-    padding-top: 10px;
-    padding-bottom: 10px;
-}
-
-/* Убираем дополнительное пространство после сетки изображений */
+/* Убираем лишнее пространство после сетки изображений */
 #ingredients .ingredient .image-grid {
     margin-bottom: 0;
 }
 
-/* Убираем лишние отступы у изображений внутри сетки */
 #ingredients .ingredient .image-grid figure {
     margin-bottom: 0;
 }
 
-/* Мобильная версия */
-@media (max-width: 480px) {
-    #ingredients .ingredient {
-        margin-bottom: 8px;
-        padding-top: 8px;
-        padding-bottom: 8px;
-    }
-
-    #ingredients .ingredient .image-grid {
-        margin-bottom: 0;
-    }
-}
-/* Уменьшаем вертикальные отступы у советов повара */
-.chef-advice {
-    margin-top: -3px;
-    margin-bottom: -3px;
-    padding-top: 25px;
-    padding-bottom: 25px;
-}
-/* Единое расстояние между всеми продуктами */
-#ingredients .ingredient {
-    margin-bottom: 0 !important;
-}
-
-#ingredients .ingredient + .ingredient {
-    margin-top: 24px !important;
-}
-
-/* Сохраняем одинаковый внутренний отступ сверху */
-#ingredients .ingredient {
-    padding-top: 10px;
-}
-
-/* Мобильная версия */
-@media (max-width: 480px) {
-    #ingredients .ingredient + .ingredient {
-        margin-top: 20px !important;
-    }
+/* Отступы у изображений продуктов */
+#ingredients .ingredient img {
+    margin-bottom: 10px;
 }
