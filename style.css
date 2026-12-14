@@ -896,3 +896,26 @@ figcaption {
 #ingredients .ingredient img {
     margin-bottom: 10px;
 }
+/* Увеличенный заголовок разделителя */
+.section-separator img {
+    width: 80px;
+    height: 80px;
+    max-width: 80px;
+}
+
+.section-separator .step {
+    font-size: 42px;
+}
+
+/* Мобильная версия */
+@media (max-width: 480px) {
+    .section-separator img {
+        width: 64px;
+        height: 64px;
+        max-width: 64px;
+    }
+
+    .section-separator .step {
+        font-size: 34px;
+    }
+}
