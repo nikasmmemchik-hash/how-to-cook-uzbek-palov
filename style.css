@@ -1,4 +1,5 @@
 
+
 /* Основные настройки */
 * {
     margin: 0;
@@ -382,7 +383,7 @@ figcaption {
 .cooking-card {
     display: grid;
     grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-    align-items: center;
+    align-items: start;
     gap: 25px;
     margin: 0;
     padding: 15px;
