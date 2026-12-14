@@ -922,3 +922,59 @@ main.article > .intro .lead {
     margin: 8px 0 0;
     color: #000;
 }
+/* ===== Главное фото на всю ширину страницы, без смещения ===== */
+body {
+    background: #fff;
+    color: #000;
+    overflow-x: hidden;
+}
+
+.full-width-image,
+.full-width-photo {
+    width: 100vw;
+    position: relative;
+    left: 50%;
+    right: 50%;
+    margin-left: -50vw;
+    margin-right: -50vw;
+    text-align: left;
+}
+
+.full-width-image img,
+.full-width-photo img {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin: 0;
+}
+
+/* ===== Карточки шагов: без фона, рамок и теней ===== */
+.cooking-card {
+    background: none;
+    border: none;
+    box-shadow: none;
+    padding: 0;
+    margin: 0 0 24px;
+}
+
+/* ===== Иконки-разделители между частями статьи ===== */
+.section-icon {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 32px auto;
+    text-align: center;
+}
+
+.section-icon svg {
+    width: 72px;
+    height: 72px;
+    display: block;
+}
+
+.section-icon-caption {
+    margin: 8px 0 0;
+    font-size: 16px;
+    color: #000;
+    text-align: center;
+}
