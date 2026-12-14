@@ -863,3 +863,33 @@ figcaption {
         margin-bottom: 8px;
     }
 }
+/* Уменьшенные отступы между продуктами */
+
+#ingredients .ingredient {
+    margin-bottom: 12px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+/* Убираем дополнительное пространство после сетки изображений */
+#ingredients .ingredient .image-grid {
+    margin-bottom: 0;
+}
+
+/* Убираем лишние отступы у изображений внутри сетки */
+#ingredients .ingredient .image-grid figure {
+    margin-bottom: 0;
+}
+
+/* Мобильная версия */
+@media (max-width: 480px) {
+    #ingredients .ingredient {
+        margin-bottom: 8px;
+        padding-top: 8px;
+        padding-bottom: 8px;
+    }
+
+    #ingredients .ingredient .image-grid {
+        margin-bottom: 0;
+    }
+}
