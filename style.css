@@ -823,3 +823,16 @@ figcaption {
         font-size: 23px;
     }
 }
+/* Нижнее фото на всю ширину экрана */
+.full-width-bottom-image {
+    width: 100vw;
+    margin-left: calc(50% - 50vw);
+    margin-right: calc(50% - 50vw);
+}
+
+.full-width-bottom-image img {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+}
