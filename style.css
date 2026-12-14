@@ -799,3 +799,40 @@ figcaption {
     background-color: #263916;
     color: #fff;
 }
+/* Выравнивание последующих разделов по основной колонке */
+
+/* Разделители и подзаголовки */
+.section-separator {
+    width: 100%;
+    max-width: 900px;
+    margin-left: 0;
+    margin-right: auto;
+    text-align: center;
+}
+
+.section-separator .step {
+    display: block;
+    text-align: center;
+}
+
+/* Основные блоки после приготовления */
+#ingredients,
+#serving,
+.tea-section,
+.download-section {
+    width: 100%;
+    max-width: 900px;
+    margin-left: 0;
+    margin-right: auto;
+}
+
+/* Адаптация для небольших экранов */
+@media (max-width: 1250px) {
+    .section-separator,
+    #ingredients,
+    #serving,
+    .tea-section,
+    .download-section {
+        max-width: 100%;
+    }
+}
