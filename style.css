@@ -398,7 +398,7 @@ figcaption {
 /* Советы повара */
 .chef-advice {
     display: flex;
-    align-items: center;
+    align-items: flex-start;
     gap: 30px;
     margin: 0;
     padding: 30px;
